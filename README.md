@@ -2,7 +2,7 @@
 
 Learning GIT adn Python Foundation
 
-## GIT COMMANDS
+## GIT COMMANDS:
 
 ```
 git config --global user.name
@@ -18,3 +18,14 @@ git remote add origin https://github_adress
 git push origin master
 git pull origin master
 ```
+
+## Python Foundation:
+
+- Primitive Variable
+- Function
+- Object
+- Class
+- Class deep dive
+- Operation & Conditions
+- Loops
+- ...
