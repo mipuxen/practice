@@ -38,3 +38,21 @@ print(course)
 
 
 print("========== Boolean ==========")
+# functions > type() input() bool() int() str()
+y = input("Give your value for y:")
+print("y:", y)
+
+result = y.isnumeric()
+print(f"the input value is numeric: {result}")
+
+# TRUTHY VS FALSY value
+# TRUTHY  > true, 100 -00 "MIT"
+# FALSY > False 0 ""  None
+
+
+# bir dona true 100 raqam qo'shsak or mantiq sabab natija true chiqdi
+test_falsy = "" or False or None or 0 or 100
+print("The FALSY:", bool(test_falsy))
+
+test_truthy = "MIT"
+print("The TRUTHY:", bool(test_truthy))
