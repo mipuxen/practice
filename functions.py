@@ -37,3 +37,21 @@ print("result1:", result1)
 
 result2 = greeting("Justin")
 print("result2:", result2)
+
+
+print("===== Keyword & default arguments =====")
+
+
+# DEFINE
+def give_greet(name, age=22):  # default argument
+    print("give_greet is excuted")
+    return f"Hi {name}, you are {age} years old!"
+
+
+# call
+# name= age= keyword va o`qish uchun oson deb aytildi
+result3 = give_greet(name="Shuhratbek", age=24)
+print("result3:", result3)
+
+result4 = give_greet("Martin")
+print("result4:", result4)
