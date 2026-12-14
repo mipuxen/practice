@@ -10,6 +10,7 @@
 import array  # package/ module
 import math  # package
 from math import ceil
+
 print("=======What is object =====")
 
 # * An Object has state and method properties

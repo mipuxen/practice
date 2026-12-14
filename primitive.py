@@ -50,7 +50,7 @@ print(f"the input value is numeric: {result}")
 # FALSY > False 0 ""  None
 
 
-# bir dona true 100 raqam qo'shsak or mantiq sabab natija true chiqdi
+# bir dona true 100 raqam qo'shsak or mantiq sabab natija True chiqdi
 test_falsy = "" or False or None or 0 or 100
 print("The FALSY:", bool(test_falsy))
 
