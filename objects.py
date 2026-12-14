@@ -44,6 +44,10 @@ except KeyError as err:
 except AttributeError as err:
     print("No speed found", err)
 else:
-    print("Excuted successfully without errors")
+    print("Executed successfully without errors")
 finally:
     print("Final closing logic")
+
+# xatolari turi umuman qiziq bolmasa exception orqali hamma xaton bittada ushlab beradi.
+# General error ushlash - except exception as error; print("general error:", error)
+# shu uslubda hamma xatolari ushlab olish mumkin.
