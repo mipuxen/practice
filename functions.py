@@ -55,3 +55,19 @@ print("result3:", result3)
 
 result4 = give_greet("Martin")
 print("result4:", result4)
+
+print("======= Scope ======")
+
+b = 100  # step 3 tashqaridan
+
+# DEFINE
+
+
+def calculate(a, b):  # step2 argumentdan qidiradi
+    c = a * b  # step1
+    print(f"the c value: {c}")
+
+
+# CALL
+calculate(5, 50)
+# parametr  1 ta bo'lsa argument 2 ta berish mantiqiy xatolik hisoblanadi
