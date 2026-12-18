@@ -1,4 +1,4 @@
-# * 34-dars - OBJECTLAT
+# * 34-dars - OBJECTLAR
 
 ''' OBJECTS 
 (1)  What is Object 
@@ -37,18 +37,21 @@ car_dict = dict(name="Toyota", year=2026, electric=True)
 
 try:
     print("passed here")
-    a = car_dict.speed
-    result = car_dict("origin")
-    print("result:", result)
-except KeyError as err:
-    print("No origin state property found", err)
-except AttributeError as err:
-    print("No speed found", err)
+    # a = car_dict.speed
+    # result = car_dict["origin"]
+    # print("result:", result)
+# except KeyError as err:
+#     print("No origin state property found", err)
+# except AttributeError as err:
+#     print("No speed found", err)
+except Exception as error:
+    print("general error:", error)
+
 else:
     print("Executed successfully without errors")
 finally:
     print("Final closing logic")
 
 # xatolari turi umuman qiziq bolmasa exception orqali hamma xaton bittada ushlab beradi.
-# General error ushlash - except exception as error; print("general error:", error)
+# General error ushlash - except Exception as error; print("general error:", error)
 # shu uslubda hamma xatolari ushlab olish mumkin.
